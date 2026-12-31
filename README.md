@@ -41,3 +41,5 @@ Here are a few foundational projects that represent my technical exploration and
    * *Modular Data Analysis:* A structured Python application utilizing CSV loading, dictionary parsing, and NumPy arrays to process and analyze basic vital signs.
 3. **[Student & Course Data Management System](https://github.com/Ilona-Isil-Ileri/student-data-management-system)**
    * *File Handling & Logic:* A text-based application practicing structured file operations (`.txt`), user input loops, and record management logic.
+4. **[Varaosat Oy – Relational Database Design](https://github.com/Ilona-Isil-Ileri/varaosat-database-project)**
+   * MySQL Workbench ER model and SQL implementation (tables, views, and sample data) adapted from a database exercise to demonstrate basic database literacy.
